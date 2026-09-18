@@ -1,28 +1,35 @@
 package uk.accente.commoImperium.api;
 
+import org.springframework.stereotype.Service;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 
-import uk.accente.commoImperium.morag.MoragService;
+import uk.accente.commoImperium.Persona;
+import uk.accente.commoImperium.conversation.ConversationRecords;
+import uk.accente.commoImperium.persona.PersonaLoader;
+import uk.accente.commoImperium.persona.PersonaService;
 
 import java.util.Map;
 
 //this class answers requests from the internet and what its method returns is the response
 @RestController
+@Service
+
 public class ReplyController {
 
 
-    private final MoragService morag;
+    private final PersonaService characterFeatures;
+    private final ConversationRecords threadDirectory;
+    private final PersonaLoader character;
 
-    //do NOT write "new MoragService(...)".
-    //     Spring already built one (because of @Service) and passes it in here.
-    //     This handing-over is called DEPENDENCY INJECTION - you declare what you need,
-    //     Spring supplies it. Why it matters: in a test, Spring could hand in a FAKE
-    //     brain that costs nothing, and this class would never know the difference.
-    public ReplyController(MoragService morag){
-        this.morag = morag;
+    public ReplyController(PersonaService characterFeatures, ConversationRecords threadDirectory, PersonaLoader character){
+        this.characterFeatures = characterFeatures;
+        this.threadDirectory = threadDirectory;
+        //P = p;
+
+        this.character = character;
     }
 
     // When someone visits /api/reply, run this method.
@@ -31,12 +38,11 @@ public class ReplyController {
     // GET is used for now so you can test from the address bar. Later it becomes
     // POST, because GET is meant for fetching, not for work that costs money.
     @GetMapping("/api/reply")
-    public Map<String, Object> reply(@RequestParam String text){
+    public Map<String, Object> reply(@RequestParam String text, Persona P){
 
         return Map.of(
                 "you", text,
-                "morag", morag.reply(text)
-        );
+                "morag", characterFeatures.reply(text, P));
     }
 
 }

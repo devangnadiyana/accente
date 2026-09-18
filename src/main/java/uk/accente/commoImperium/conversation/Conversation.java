@@ -7,13 +7,14 @@ import java.util.UUID;
 
 public class Conversation {
 
-    final UUID id;//convo thread id
+    private final String id;//convo thread id
     Persona personaId;//id of the character morag/ed
     ArrayList<Message> messages;// message containg the record message(role and text), idea is once a message comes it gets in this arraylist, role being the chararcters
-
+    private Persona persona;
 
     public Conversation(Persona personaId) {
-        this.id = UUID.randomUUID();
+        this.id= UUID.randomUUID().toString();
+        //this.ID = id.toString();
         this.personaId = personaId;
         this.messages = new ArrayList<>();//this not in the bracket because the list is made on the spot not like a value and the variable is initiated
     }
@@ -28,8 +29,14 @@ public class Conversation {
     }
 
 
-    public UUID getId() {
+    public String getId() {
+        //id = ID.toString();
         return id;
+
+    }
+    //Added getter so the controller can fetch the persona (and its prompt)
+    public Persona getPersona() {
+        return persona;
     }
 
 /*
