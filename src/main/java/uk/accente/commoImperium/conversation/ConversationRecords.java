@@ -4,7 +4,9 @@ import org.springframework.web.server.ResponseStatusException;
 import uk.accente.commoImperium.*;
 import uk.accente.commoImperium.conversation.Conversation;
 import org.springframework.stereotype.Service;
-
+import uk.accente.commoImperium.conversation.Conversation;
+import uk.accente.commoImperium.Persona;
+import uk.accente.commoImperium.conversation.Message;
 import java.util.Scanner;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
@@ -36,37 +38,4 @@ public class ConversationRecords {
         return c;
     }
 }
-/*
-@GetMapping("/api/reply")
-public Map<String, Object> reply(
-        @RequestParam(required = false) String conversation,
-        @RequestParam(defaultValue = "glasgow_morag") String persona,
-        @RequestParam String text) {
-
-    // 1. new or continuing?
-    Conversation c;
-    if (conversation == null) {
-        Persona p = character.get(persona);        // look up the character
-        c = threadDirectory.addConversation(p);    // create a fresh conversation
-    } else {
-        c = threadDirectory.findConvoRecord(conversation);  // fetch existing (404 if bogus)
-    }
-
-    // 2. record the learner's line
-    c.addMessages(new Message("user", text));
-
-    // 3. ask the AI: persona + full transcript
-    String reply = characterFeatures.reply(c.getPersona(), c.getMessages());
-
-    // 4. record the AI's reply (or she forgets herself, and Anthropic rejects it)
-    c.addMessages(new Message("assistant", reply));
-
-    // 5. hand back the id + both lines
-    return Map.of(
-            "conversationId", c.getId(),
-            "you", text,
-            "morag", reply
-    );
-}
- */
 

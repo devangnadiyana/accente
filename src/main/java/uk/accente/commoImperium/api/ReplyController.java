@@ -7,7 +7,9 @@ import org.springframework.web.bind.annotation.RestController;
 
 
 import uk.accente.commoImperium.Persona;
+import uk.accente.commoImperium.conversation.Conversation;
 import uk.accente.commoImperium.conversation.ConversationRecords;
+import uk.accente.commoImperium.conversation.Message;
 import uk.accente.commoImperium.persona.PersonaLoader;
 import uk.accente.commoImperium.persona.PersonaService;
 
@@ -15,7 +17,7 @@ import java.util.Map;
 
 //this class answers requests from the internet and what its method returns is the response
 @RestController
-@Service
+
 
 public class ReplyController {
 
@@ -38,11 +40,30 @@ public class ReplyController {
     // GET is used for now so you can test from the address bar. Later it becomes
     // POST, because GET is meant for fetching, not for work that costs money.
     @GetMapping("/api/reply")
-    public Map<String, Object> reply(@RequestParam String text, Persona P){
+    public Map<String, Object> reply(@RequestParam(required = false) String conversation,
+                                     @RequestParam(defaultValue =  "glasgow_morag") String persona,
+                                     @RequestParam String text){
+
+        Conversation c;
+        if(conversation == null){//if the convo is null
+            Persona p = character.get(persona);//get the persona selected when the user started the chat
+            c = threadDirectory.addConversation(p);//add that convo in the store as its new
+        }
+        else{
+            c = threadDirectory.findConvoRecord((conversation));//if the convo exists ie not null just find it hrough the findconvo method
+        }
+
+        c.addMessages(new Message("user", text));//add the message for the ai, role is who sended here its the user and their text
+
+        String reply = characterFeatures.reply(c.getMessages(), c.getPersona());//before the ai replies we provife with all the previous texts so it knows
+        // exactly what it was about otherwise every reply would be a brand new convo
+
+        c.addMessages(new Message("assistant", reply));//assistant is the ai
 
         return Map.of(
+                "conversationId", c.getId(),
                 "you", text,
-                "morag", characterFeatures.reply(text, P));
+                "morag", reply);
     }
 
 }

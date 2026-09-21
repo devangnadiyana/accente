@@ -8,14 +8,14 @@ import java.util.UUID;
 public class Conversation {
 
     private final String id;//convo thread id
-    Persona personaId;//id of the character morag/ed
+    Persona persona;//id of the character morag/ed
     ArrayList<Message> messages;// message containg the record message(role and text), idea is once a message comes it gets in this arraylist, role being the chararcters
-    private Persona persona;
+    //private Persona persona;
 
-    public Conversation(Persona personaId) {
+    public Conversation(Persona persona) {
         this.id= UUID.randomUUID().toString();
         //this.ID = id.toString();
-        this.personaId = personaId;
+        this.persona = persona;
         this.messages = new ArrayList<>();//this not in the bracket because the list is made on the spot not like a value and the variable is initiated
     }
 

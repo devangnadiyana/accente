@@ -1,4 +1,4 @@
-package uk.accente.commoImperium.conversation;
+/*package uk.accente.commoImperium.conversation;
 
 import org.springframework.web.bind.annotation.GetMapping;
 
@@ -14,4 +14,4 @@ public class ConversationService {
     public ConcurrentHashMap<String, Object> reply() {
         g
     }
-}
+}*/

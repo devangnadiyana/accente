@@ -6,7 +6,10 @@ import org.springframework.http.MediaType;//mediatype is a label meaning its jso
 import org.springframework.stereotype.Service;//service marks this the class spring should build and manage
 import org.springframework.web.client.RestClient;//its spring's tool for calling other websites
 import uk.accente.commoImperium.Persona;
+import uk.accente.commoImperium.conversation.Conversation;
+import uk.accente.commoImperium.conversation.Message;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
@@ -44,13 +47,17 @@ morag service is asking, and /api/health is the one being asked
         this.model = model;//same
     }
 
-    public String reply(String learnerSaid, Persona p){// the main function, imput what the learner said, and output what morang reply in strings
+    public String reply(ArrayList<Message> history, Persona p){// the main function, imput what the learner said, and output what morang reply in strings
+        List<Map<String, String>> a = new ArrayList<>();
 
+        for (Message i : history){
+            a.add(Map.of("role", i.role(), "content", i.text()));
+        }
         Map<String, Object> body = Map.of(//builds the data parcel that will be sent to anthropic
                 "model", model,// this says which ai model to answer
                 "max_tokens", 300,//no more than 300 tokens for the reply
-                "system", new PersonaLoader(),//send morag's character instructuions
-                "messages", List.of(Map.of("role", "user", "content", learnerSaid ))// send the actual conversation
+                "system", p.prompt(),//send morag's character instructuions
+                "messages", a// send the actual conversation
         );
 
         Map response = http.post()//start buildimg a post request
