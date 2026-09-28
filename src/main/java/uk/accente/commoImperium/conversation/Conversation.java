@@ -1,6 +1,8 @@
 package uk.accente.commoImperium.conversation;
 
 import uk.accente.commoImperium.Persona;
+import uk.accente.commoImperium.repair.Breakdown;
+import uk.accente.commoImperium.repair.RepairDetector;
 
 import java.util.ArrayList;
 import java.util.UUID;
@@ -11,12 +13,21 @@ public class Conversation {
     Persona persona;//id of the character morag/ed
     ArrayList<Message> messages;// message containg the record message(role and text), idea is once a message comes it gets in this arraylist, role being the chararcters
     //private Persona persona;
-
+    ArrayList<Breakdown> detector;
     public Conversation(Persona persona) {
         this.id= UUID.randomUUID().toString();
         //this.ID = id.toString();
         this.persona = persona;
         this.messages = new ArrayList<>();//this not in the bracket because the list is made on the spot not like a value and the variable is initiated
+        this.detector = new ArrayList<>();
+    }
+
+    public ArrayList<Breakdown> geD() {
+        return detector;
+    }
+
+    public void addgarbles(Breakdown m) {
+        detector.add(m);
     }
 
 
@@ -37,6 +48,17 @@ public class Conversation {
     //Added getter so the controller can fetch the persona (and its prompt)
     public Persona getPersona() {
         return persona;
+    }
+
+    public String lastAssistantLine() {
+        for (int i = messages.size() - 1; i >= 0; i--) {
+            Message m = messages.get(i);
+            if (m.role().equals("assistant")) {
+                return m.text();
+            }
+        }
+        return null;
+    }
     }
 
 /*

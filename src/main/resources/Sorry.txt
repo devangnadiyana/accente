@@ -1,0 +1,183 @@
+# bare openers (the ? matters — bare "what" would fire on "what bed?")
+sorry?
+sorry
+pardon?
+pardon
+pardon me
+i beg your pardon
+beg your pardon
+beg pardon
+excuse me?
+what?
+eh?
+huh?
+hm?
+hmm?
+come again
+say again
+say what
+you what
+you wot
+do what?
+what's that?
+what was that?
+what's that then
+
+# asking to repeat
+say that again
+can you say that again
+could you say that again
+please say that again
+say it again
+can you say it again
+can you repeat
+could you repeat
+would you repeat
+please repeat
+repeat that
+repeat please
+repeat that please
+can you repeat that
+could you repeat that
+one more time
+once more
+once again
+again please
+again?
+run that by me again
+run that past me again
+go over that again
+can you go over that again
+would you mind repeating
+would you mind saying that again
+i need that again
+i need you to repeat
+
+# didn't catch / hear
+i didn't catch that
+didn't catch that
+didn't catch
+i didn't quite catch
+didn't quite catch
+i didn't get that
+didn't get that
+didn't get it
+didn't get you
+i didn't hear
+didn't hear that
+didn't hear you
+i couldn't hear
+couldn't hear
+couldn't hear you
+can't hear you
+i can't hear
+i missed that
+missed that
+i missed the last
+sorry i missed that
+
+# don't understand
+i didn't understand
+didn't understand
+i don't understand
+don't understand
+i not understand
+not understand
+no understand
+i don't follow
+didn't follow
+i'm not following
+not following
+i'm lost
+you lost me
+you've lost me
+lost me
+i'm confused
+i don't get it
+don't get it
+i don't get you
+that went over my head
+over my head
+i'm not with you
+not with you
+i'm not sure i understand
+not sure i understand
+not sure i follow
+i'm not sure what you mean
+not sure what you mean
+i don't know what you mean
+don't know what you mean
+no idea what you mean
+what do you mean
+what does that mean
+what's that mean
+what do you mean by
+what are you saying
+what are you on about
+what you on about
+what does that word mean
+what's that word
+what was that word
+i don't know this word
+i don't know that word
+what means
+what is the meaning
+what's the meaning
+meaning?
+
+# slow down / rephrase / clarify
+slow down
+can you slow down
+could you slow down
+please slow down
+slower
+slower please
+speak slower
+speak more slowly
+more slowly
+can you speak slower
+could you speak more slowly
+too fast
+that was too fast
+you're going too fast
+you're talking too fast
+speak up
+louder please
+can you speak up
+can you rephrase
+could you rephrase
+rephrase that
+put that another way
+say it another way
+say it differently
+another way
+can you explain
+could you explain
+explain that
+explain please
+can you clarify
+could you clarify
+spell that
+can you spell that
+how do you spell
+
+# mid-sentence stall
+wait what
+wait, what
+hang on what
+hold on what
+sorry what
+
+# non-native learner phrasings — your actual users
+sorry my english
+my english is not good
+i don't speak english well
+please slow
+slowly please
+please again
+please one more time
+sorry i don't understand
+excuse me i don't understand
+this word i don't know
+can you explain please
+what is this word

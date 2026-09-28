@@ -23,7 +23,5 @@ public class ConversationRecordsTest {
     @Test
     void checkID(){
         ConversationRecords c = new ConversationRecords();
-        assertThrows(ResponseStatusException.class, () -> c.findConvoRecord("junior doggy"));}
-    
-    }
+        assertThrows(ResponseStatusException.class, () -> c.findConvoRecord("junior doggy"));}}
 
