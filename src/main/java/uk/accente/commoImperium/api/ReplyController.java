@@ -12,6 +12,8 @@ import uk.accente.commoImperium.conversation.ConversationRecords;
 import uk.accente.commoImperium.conversation.Message;
 import uk.accente.commoImperium.persona.PersonaLoader;
 import uk.accente.commoImperium.persona.PersonaService;
+import uk.accente.commoImperium.repair.Breakdown;
+import uk.accente.commoImperium.repair.RepairDetector;
 
 import java.util.Map;
 
@@ -25,13 +27,15 @@ public class ReplyController {
     private final PersonaService characterFeatures;
     private final ConversationRecords threadDirectory;
     private final PersonaLoader character;
+    private final RepairDetector repairD;
 
-    public ReplyController(PersonaService characterFeatures, ConversationRecords threadDirectory, PersonaLoader character){
+    public ReplyController(PersonaService characterFeatures, ConversationRecords threadDirectory, PersonaLoader character, RepairDetector repairD){
         this.characterFeatures = characterFeatures;
         this.threadDirectory = threadDirectory;
         //P = p;
 
         this.character = character;
+        this.repairD = repairD;
     }
 
     // When someone visits /api/reply, run this method.
@@ -54,6 +58,15 @@ public class ReplyController {
         }
 
         c.addMessages(new Message("user", text));//add the message for the ai, role is who sended here its the user and their text
+
+        if(repairD.isRepair(text)){//
+            String prior = c.lastAssistantLine();
+            if(prior != null){
+                Breakdown b = new Breakdown(text, prior);
+                c.addgarbles(b);
+                System.out.println(b);
+            }
+        }
 
         String reply = characterFeatures.reply(c.getMessages(), c.getPersona());//before the ai replies we provife with all the previous texts so it knows
         // exactly what it was about otherwise every reply would be a brand new convo
