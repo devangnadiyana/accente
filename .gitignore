@@ -1,8 +1,7 @@
+# Secrets: keys live in .env and are never committed.
 .env
 api_key.txt
 
-
-.env//this helps makes it impossible git to ever upload the secret keys live by convention
 HELP.md
 target/
 .mvn/wrapper/maven-wrapper.jar
@@ -36,3 +35,12 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Accente ###
+# The local database file (H2). It holds learners' conversations: never commit it.
+# The leading slash matters: it means "the data folder at the top", not the Java package
+# called data further down, which must be committed.
+/data/
+# Files with keys in them.
+.env.*
+!.env.example

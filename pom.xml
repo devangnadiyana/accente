@@ -10,9 +10,9 @@
 	</parent>
 	<groupId>uk.accente</groupId>
 	<artifactId>accente</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<version>0.1.0</version>
+	<name>accente</name>
+	<description>Accentè: learn to understand a UK regional accent before you arrive</description>
 	<url/>
 	<licenses>
 		<license/>
@@ -30,14 +30,42 @@
 		<java.version>21</java.version>
 	</properties>
 	<dependencies>
+		<!-- The web server and the @RestController machinery. -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-webmvc</artifactId>
 		</dependency>
 
+		<!-- The database layer: turns Java objects into table rows and back (JPA + Hibernate). -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-data-jpa</artifactId>
+		</dependency>
+
+		<!-- Two database drivers. H2 is a database in a single file: nothing to install.
+		     Postgres is the real one, used when the app is deployed. Which one runs is decided by
+		     spring.datasource.url, never by the code. -->
+		<dependency>
+			<groupId>com.h2database</groupId>
+			<artifactId>h2</artifactId>
+			<scope>runtime</scope>
+		</dependency>
+		<dependency>
+			<groupId>org.postgresql</groupId>
+			<artifactId>postgresql</artifactId>
+			<scope>runtime</scope>
+		</dependency>
+
+		<!-- Test tools. Spring Boot 4 pairs each starter with a "-test" twin; these are the twins
+		     of the two starters above. scope=test: used when testing, left out of the app itself. -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-webmvc-test</artifactId>
+			<scope>test</scope>
+		</dependency>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-data-jpa-test</artifactId>
 			<scope>test</scope>
 		</dependency>
 	</dependencies>

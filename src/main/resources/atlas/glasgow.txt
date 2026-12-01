@@ -1,0 +1,76 @@
+# Accentè Atlas: GLASGOW
+#
+# DRAFT. Written from general knowledge of Glasgow speech, not yet checked by a Glaswegian.
+# Every line needs a local speaker to confirm it or strike it before learners rely on it.
+#
+# One feature per line, nine fields separated by |
+#
+#   id | layer | level | name | cues | example | plain English | note | source
+#
+#   layer  one of: sounds, rhythm, linking, words, grammar, meaning
+#   level  1 = met in the first days, 2 = common, 3 = harder or rarer
+#   cues   spellings that reveal the feature in a written line, separated by commas.
+#          A cue of two or more words must appear together, in that order.
+#          Leave cues empty for a sound that spelling does not show; the listening clips train those.
+#   source where the line was confirmed. Empty = not yet confirmed by anyone.
+#
+# Never use the | character inside a field. Lines starting with # are comments.
+
+# ---------- sounds ----------
+gla.oo | sounds | 1 | "oo" for "ow": oot, doon, aboot | oot, doon, aboot, hoose, toon, noo, roond, broon, oor | Come oot the hoose. | Come out of the house. | The vowel in out, down and house is said as "oo". |
+gla.ah | sounds | 1 | "Ah" for "I" | ah, ah'm, ah'll, ah've, ah'd | Ah'm no sure. | I'm not sure. | "I" is a short "Ah". |
+gla.whit | sounds | 1 | whit, wis, jist, wan | whit, wis, jist, wan, ony, mibbe, hauf, efter | Whit wis that? | What was that? | The vowel shifts in very common words: whit (what), wis (was), jist (just), wan (one), mibbe (maybe), efter (after). |
+gla.ae | sounds | 2 | hame, heid, mair, dae | hame, heid, deid, mair, dae, gie, auld, cauld, haud, baith, stane | Ah'm gaun hame tae ma bed. | I'm going home to my bed. | Scots vowels in everyday words: hame (home), heid (head), mair (more), dae (do), gie (give), auld (old). |
+gla.l-drop | sounds | 2 | no "l" at the end: aw, baw, fitba | aw, baw, caw, faw, waw, fitba | He's fitba daft. | He's mad about football. | The "l" at the end of all, ball, call and football is not said. |
+gla.r | sounds | 2 | every "r" is said |  | Park the car over there. | Park the car over there. | Unlike most accents of England, "r" is pronounced after a vowel (car, park, girl), often as one quick tap of the tongue. |
+gla.t-stop | sounds | 2 | a swallowed "t" |  | A bottle of water. | A bottle of water. | "T" in the middle or at the end of a word becomes a catch in the throat: "bo'le", "wa'er". Spelling does not show it. |
+gla.th-h | sounds | 3 | "th" as "h": hink, hing | hink, hing, hings, nuhin, suhin, everyhin, anyhin | Ah hink it's a good hing. | I think it's a good thing. | In quick speech the "th" of think, thing and nothing can become "h". |
+
+# ---------- rhythm ----------
+gla.rise | rhythm | 3 | statements that rise at the end |  | It's just round the corner. | It's just round the corner. | Many plain statements end on a rising tune. It can sound like a question when it is not one. |
+gla.fast | rhythm | 3 | short, clipped vowels at speed |  | Are ye wanting a cup of tea? | Do you want a cup of tea? | Vowels are kept short and friends talk fast, so words seem to arrive all at once. |
+
+# ---------- linking ----------
+gla.short | linking | 1 | short little words: tae, wi', fae, ma, yer | tae, wi, fae, ma, yer | Ah'm gaun tae the shops wi' ma pal. | I'm going to the shops with my friend. | Small grammar words are shortened: tae (to), wi' (with), fae (from), ma (my), yer (your). |
+gla.run | linking | 2 | words squeezed together: d'ye, gie's, 'mon | d'ye, gie's, mon, c'mon, wannae | D'ye want a cup o' tea? | Do you want a cup of tea? | Common phrases are squeezed into one word: d'ye (do you), gie's (give me), 'mon (come on). |
+
+# ---------- words ----------
+gla.wee | words | 1 | wee = small, a little | wee | Gie's a wee minute. | Give me a moment. | Also softens a request: "a wee favour", "a wee look". |
+gla.aye | words | 1 | aye = yes, naw = no | aye, naw | Aye, that's fine. | Yes, that's fine. |  |
+gla.messages | words | 2 | messages = shopping | messages | Ah'm away tae get the messages. | I'm going to get the shopping. | Groceries, not texts. |
+gla.greetin | words | 2 | greetin' = crying | greetin | The wean's greetin'. | The child is crying. | Nothing to do with saying hello. |
+gla.wean | words | 2 | wean = child | wean, weans | She's got three weans. | She has three children. |  |
+gla.family | words | 2 | maw, da, lassie, laddie | maw, da, mammy, lassie, lassies, laddie, granny | Is yer maw in? | Is your mum in? | maw or mammy (mum), da (dad), lassie (girl or young woman), laddie (boy). |
+gla.the-day | words | 2 | the day, the night, the morra, the now | the day, the night, the morra, the morn, the now, the noo | Ah'll see ye the morra. | I'll see you tomorrow. | the day (today), the night (tonight), the morra (tomorrow), the now (right now). |
+gla.stay | words | 2 | stay = live | where d'ye stay, where dae ye stay, where do ye stay, where do you stay | Where dae ye stay? | Where do you live? | They are asking for your home, not your hotel. |
+gla.mind | words | 2 | mind = remember | mind an, mind and, mind tae | Mind an' phone yer maw. | Remember to phone your mum. |  |
+gla.pure | words | 2 | pure, dead = very | pure, dead good, dead easy, dead brilliant, dead nice, dead busy, dead quiet | It's pure baltic. | It's really freezing. |  |
+gla.weather | words | 2 | baltic, dreich, drookit | baltic, dreich, drookit, roastin | It's dreich oot there. | It's grey and miserable out there. | baltic (freezing), dreich (grey and wet), drookit (soaked), roastin' (very hot). |
+gla.blether | words | 2 | blether = a chat | blether, bletherin, blethering | Come in for a wee blether. | Come in for a little chat. |  |
+gla.outwith | words | 2 | outwith = outside | outwith | That's outwith ma control. | That's outside my control. | Used in formal writing too: emails, letters, notices. |
+gla.scunnered | words | 3 | scunnered = fed up | scunnered, scunner | Ah'm scunnered wi' this rain. | I'm fed up with this rain. |  |
+gla.crabbit | words | 3 | crabbit = grumpy | crabbit | He's awfy crabbit the day. | He's very grumpy today. |  |
+gla.mingin | words | 3 | mingin', boggin', manky = dirty | mingin, minging, boggin, manky, clatty | That bin's mingin'. | That bin is disgusting. |  |
+gla.piece | words | 3 | piece = sandwich | yer piece, ma piece, piece an, a piece and | Have ye got yer piece? | Have you got your sandwich? |  |
+gla.steamin | words | 3 | steamin' = drunk | steamin, blootered | He came in steamin'. | He came in drunk. |  |
+gla.chum | words | 3 | chum = go along with | chum | Ah'll chum ye tae the bus. | I'll walk with you to the bus. |  |
+
+# ---------- grammar ----------
+gla.nae | grammar | 1 | -nae = not: cannae, dinnae, didnae | cannae, dinnae, didnae, willnae, wullnae, wisnae, wasnae, isnae, doesnae, havenae, shouldnae, couldnae, wouldnae | Ah cannae see it. | I can't see it. | The ending -nae does the job of n't. |
+gla.yous | grammar | 1 | youse = you, more than one person | youse, yous | Are youse comin'? | Are you all coming? |  |
+gla.no | grammar | 2 | no = not | ah'm no, he's no, she's no, it's no, that's no, we're no, they're no, ye're no, no well | He's no well. | He isn't well. |  |
+gla.gonnae | grammar | 2 | gonnae = going to; also "will you" | gonnae | Gonnae no dae that? | Please don't do that. | At the start or end of a sentence it makes a request. |
+gla.away | grammar | 2 | away tae = off to | away tae, away to, away hame | Ah'm away tae ma bed. | I'm off to bed. |  |
+gla.how | grammar | 3 | how = why | how no, how did ye no, how's he no, how's she no, how are ye no | How no? | Why not? | "How" at the start of a question often means "why". |
+gla.needing | grammar | 3 | Ah'm needing, Ah'm wanting | needing, wanting | Ah'm needing a new phone. | I need a new phone. |  |
+gla.amnt | grammar | 3 | amn't = am not | amn't, amnt | Ah'm late, amn't Ah? | I'm late, aren't I? |  |
+gla.see | grammar | 3 | "See ...?" to start a topic |  | See that bus? It's always late. | You know that bus? It's always late. | "See" at the start names what the speaker is about to talk about. It is not an instruction to look. |
+
+# ---------- meaning ----------
+gla.greeting | meaning | 1 | greetings that are not questions | how ye daein, how are ye daein, awright, whit's happenin, how's it gaun | Awright pal, how ye daein? | Hello mate, how are you? | A greeting, not a real question. Say "No bad, yersel?" and carry on. |
+gla.address | meaning | 1 | pal, hen, son, big man | pal, hen, son, big man, wee man, doll | Cheers, pal. | Thanks, mate. | Friendly names for strangers. "Hen" is for women, "son" for younger men. None of them is rude. |
+gla.nae-bother | meaning | 1 | nae bother = no problem | nae bother, nae worries | Nae bother, pal. | No problem, mate. | Also means "you're welcome". |
+gla.tag | meaning | 2 | "so it is", "so Ah did" at the end | so it is, so ah did, so ah am, so ye will, so he is, so she is, so they are, so ah will, so ah have | It's freezing, so it is. | It's really freezing. | It adds emphasis and no new meaning. |
+gla.eh | meaning | 2 | "eh?" at the end | eh, know whit ah mean, know what ah mean | It's a long way, eh? | It's a long way, isn't it? | It asks you to agree. A nod or "aye" is enough. |
+gla.cheerio | meaning | 2 | cheerio, see ye efter | cheerio, see ye efter | Right, see ye efter. | Right, see you later. | "Efter" means later today, or just goodbye. |
+gla.aye-right | meaning | 3 | "aye, right" = I don't believe you | aye right | Aye, right. | Yeah, sure. I don't believe you. | Two yeses that make a no. Said flat, without a smile. |

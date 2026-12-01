@@ -1,0 +1,9 @@
+# Kept out of the Docker image. The important one is .env: keys must never be baked into an image.
+.env
+.env.*
+.git
+.github
+.idea
+target
+data
+*.md

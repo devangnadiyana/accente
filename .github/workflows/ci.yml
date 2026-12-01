@@ -1,0 +1,23 @@
+# Runs every test on each push. The tests run offline, so no keys are needed.
+name: tests
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: Run the tests
+        run: |
+          chmod +x mvnw
+          ./mvnw -B test

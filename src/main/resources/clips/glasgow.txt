@@ -1,0 +1,29 @@
+# Accentè listening check: GLASGOW
+#
+# This file is also the RECORDING SCRIPT. Each line is one sentence for a local speaker to say,
+# naturally, at their normal speed. Save each recording as
+#
+#     src/main/resources/recordings/glasgow/<id>.mp3      for example  .../gla-03.mp3
+#
+# Until a recording exists, the app reads the sentence out in the stand-in voice instead.
+#
+# DRAFT. A Glaswegian should read these aloud and reword any line they would not really say.
+#
+# One clip per line, five fields separated by |
+#
+#   id | level | Atlas features it tests | said (dialect spelling) | plain English
+#
+# Every feature id must exist in atlas/glasgow.txt or the app will not start.
+
+gla-01 | 1 | gla.greeting, gla.address | Awright pal, how ye daein? | Hello mate, how are you doing?
+gla-02 | 1 | gla.aye, gla.wee, gla.ae | Aye, jist gie me a wee minute. | Yes, just give me a moment.
+gla-03 | 1 | gla.nae, gla.ah, gla.short | Ah cannae find ma keys and Ah dinnae know where they are. | I can't find my keys and I don't know where they are.
+gla-04 | 2 | gla.away, gla.messages | Ah'm away tae get the messages. | I'm going to get the shopping.
+gla-05 | 2 | gla.how, gla.no | How did ye no tell me? | Why didn't you tell me?
+gla-06 | 2 | gla.stay, gla.ae | Where dae ye stay? | Where do you live?
+gla-07 | 2 | gla.pure, gla.weather, gla.the-day | It's pure baltic the day. | It's really freezing today.
+gla-08 | 2 | gla.oo, gla.short, gla.address | He's away doon the toon wi' his pals. | He's gone into town with his friends.
+gla-09 | 3 | gla.wean, gla.greetin, gla.l-drop | The wean's been greetin aw night. | The child has been crying all night.
+gla-10 | 3 | gla.mind, gla.family, gla.gonnae | Mind an' phone yer maw, gonnae? | Remember to phone your mum, will you?
+gla-11 | 3 | gla.scunnered, gla.tag, gla.pure | Ah'm pure scunnered wi' this rain, so Ah am. | I'm really fed up with this rain.
+gla-12 | 3 | gla.aye-right, gla.gonnae | Aye, right. Like that's gonnae happen. | Yeah, sure. As if that's going to happen.

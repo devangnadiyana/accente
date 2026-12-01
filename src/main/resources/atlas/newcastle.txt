@@ -1,0 +1,78 @@
+# Accentè Atlas: NEWCASTLE (Geordie)
+#
+# DRAFT. Written from general knowledge of Tyneside speech, not yet checked by a Geordie.
+# Every line needs a local speaker to confirm it or strike it before learners rely on it.
+#
+# One feature per line, nine fields separated by |
+#
+#   id | layer | level | name | cues | example | plain English | note | source
+#
+#   layer  one of: sounds, rhythm, linking, words, grammar, meaning
+#   level  1 = met in the first days, 2 = common, 3 = harder or rarer
+#   cues   spellings that reveal the feature in a written line, separated by commas.
+#          A cue of two or more words must appear together, in that order.
+#          Leave cues empty for a sound that spelling does not show; the listening clips train those.
+#   source where the line was confirmed. Empty = not yet confirmed by anyone.
+#
+# Never use the | character inside a field. Lines starting with # are comments.
+
+# ---------- sounds ----------
+ncl.oo | sounds | 1 | "oo" for "ow": toon, doon, oot | toon, doon, oot, aboot, hoose, broon, roond, noo | Are ye gannin doon the toon? | Are you going into town? | The vowel in town, down and out is said as "oo". "The Toon" also means Newcastle itself, and its football team. |
+ncl.ee | sounds | 2 | neet, reet = night, right | neet, reet, leet, breet | Ye'll be reet. | You'll be fine. | The vowel in night, right and light is said as "ee". |
+ncl.dee | sounds | 2 | dee = do, nee = no | dee, deein, deeing, nee | What ye deein? | What are you doing? | dee (do), deein (doing), nee (no, as in "nee bother"). |
+ncl.aa | sounds | 2 | "aa" in walk, talk, all, know | waak, taak, aal, caal, knaa, knaas | Aa knaa. | I know. | A long "aa": waak (walk), taak (talk), aal (all), knaa (know). |
+ncl.i | sounds | 2 | "Aa" for "I" | aa, aa'm, aa'll, aa've, aa'd | Aa'm gannin yem. | I'm going home. |  |
+ncl.er | sounds | 2 | "-a" for "-er": betta, propa, watta | betta, propa, watta, motha, fatha, brotha, sista, neva, togetha | It's propa good. | It's really good. | Words ending in -er end in an open "a". "Propa" (proper) also means "really". |
+ncl.yem | sounds | 2 | yem = home | yem, hyem | Aa'm gannin yem. | I'm going home. |  |
+ncl.face-goat | sounds | 3 | flat vowels in face and goat |  | Wait by the gate for the boat. | Wait by the gate for the boat. | The long vowels in face, gate, goat and boat do not glide as they do in the south. Some older speakers add a small "uh" at the end. | Watt (2002), Journal of Sociolinguistics 6(1), 44-63
+ncl.nurse | sounds | 3 | "or" for "ur": forst, borst | forst, borst | That's the forst time. | That's the first time. | In traditional Geordie "first" sounds like "forst" and "shirt" like "short". Mostly older speakers. |
+ncl.catch | sounds | 3 | a catch in the throat on p, t, k |  | A better cup of coffee. | A better cup of coffee. | In the middle of a word, p, t and k are said together with a catch in the throat. Spelling does not show it. |
+
+# ---------- rhythm ----------
+ncl.rise | rhythm | 3 | statements that rise at the end |  | It's just round the corner. | It's just round the corner. | Many plain statements end on a rise that stays high. It can sound like a question, or like surprise, when it is neither. |
+
+# ---------- linking ----------
+ncl.run | linking | 2 | words squeezed together: giz, d'ye | giz, gis, d'ye | Giz a look. | Give me a look. | Common phrases are squeezed into one word: giz (give us, meaning give me), d'ye (do you). |
+
+# ---------- words ----------
+ncl.aye | words | 1 | aye = yes; why-aye = yes, of course | aye, why aye, whey aye, wey aye | Why aye, man! | Yes, of course! |  | Newcastle University, Geordie Dictionary: A Beginner's Guide (2026)
+ncl.canny | words | 1 | canny = nice, good; also "quite" | canny | She's a canny lass. | She's a nice girl. | Also "quite" or "very": "canny good" is very good. | Newcastle University, Geordie Dictionary: A Beginner's Guide (2026)
+ncl.gan | words | 1 | gan = go, gannin = going | gan, gannin, ganning, gans | Aa'm gannin doon the shop. | I'm going down to the shop. |  |
+ncl.lass | words | 1 | lass = girl, woman; lad = boy, man | lass, lasses, lad, lads | He's oot wi' the lads. | He's out with his friends. | "Wor lass" is my wife or girlfriend. |
+ncl.mam | words | 1 | mam = mum | mam, mams | Me mam's coming up. | My mum is coming to visit. |  |
+ncl.bairn | words | 2 | bairn = child | bairn, bairns | The bairn's asleep. | The child is asleep. |  | Newcastle University, Geordie Dictionary: A Beginner's Guide (2026)
+ncl.nowt | words | 2 | nowt = nothing, owt = anything | nowt, owt | There's nowt on the telly. | There's nothing on TV. |  |
+ncl.bait | words | 2 | bait = packed lunch; scran = food | bait, scran | Have ye got your bait? | Have you got your lunch? |  |
+ncl.belta | words | 2 | belta, champion, mint = excellent | belta, belter, champion, mint | That's a belta! | That's excellent! |  |
+ncl.geet | words | 2 | geet = very, really | geet | It's geet big. | It's really big. |  |
+ncl.ower | words | 2 | ower = over; also "too" | ower | It's ower there. | It's over there. | "Ower much" is too much. |
+ncl.tatie | words | 2 | tatie = potato | tatie, taties | Tatie and leek soup. | Potato and leek soup. |  | Newcastle University, Geordie Dictionary: A Beginner's Guide (2026)
+ncl.stottin | words | 3 | stottin' doon = raining hard | stottin, stotting | It's stottin doon. | It's pouring with rain. | A "stottie" is a round, flat bread roll. |
+ncl.mortal | words | 3 | mortal = very drunk | mortal, mortalled | He was mortal last neet. | He was very drunk last night. |  |
+ncl.tab | words | 3 | tab = cigarette | tab, tabs | Have ye got a tab? | Have you got a cigarette? |  |
+ncl.radgie | words | 3 | radgie = angry, a tantrum | radgie, radge | He went radgie. | He lost his temper. |  |
+ncl.clarty | words | 3 | clarty, hacky = dirty | clarty, clarts, hacky | Your boots are clarty. | Your boots are muddy. |  |
+ncl.hoy | words | 3 | hoy = throw | hoy, hoyed, hoying | Hoy it ower here. | Throw it over here. |  |
+ncl.deek | words | 3 | deek = a look | deek | Giz a deek. | Let me have a look. |  |
+ncl.ket | words | 3 | ket = sweets | ket, kets | The bairn wants some ket. | The child wants some sweets. |  |
+ncl.whisht | words | 3 | whisht = be quiet | whisht | Whisht, the bairn's asleep. | Quiet, the child is asleep. |  |
+
+# ---------- grammar ----------
+ncl.divvent | grammar | 1 | divvn't = don't | divvn't, divvent, divven't, divint | Aa divvn't knaa. | I don't know. |  |
+ncl.me | grammar | 1 | me = my | me mam, me da, me coat, me bait, me keys, me phone, me marra, me lass | Where's me keys? | Where are my keys? |  |
+ncl.yous | grammar | 1 | yous = you, more than one person | yous, youse | Are yous coming? | Are you all coming? | One person is "ye". |
+ncl.us | grammar | 2 | us = me | give us, giz, gis, tell us, pass us, lend us, show us | Give us a hand. | Give me a hand. | "Us" very often means just "me". |
+ncl.wor | grammar | 2 | wor = our; "my" for family | wor | Wor lass is at work. | My wife is at work. | "Wor kid" is my brother or sister. |
+ncl.cannit | grammar | 2 | cannit = can't, winnit = won't | cannit, cannet, winnit, dinnit | Ye cannit park there. | You can't park there. |  |
+ncl.telt | grammar | 3 | telt = told, selt = sold | telt, selt, getten | Aa telt ye. | I told you. |  |
+
+# ---------- meaning ----------
+ncl.alreet | meaning | 1 | "alreet?" = hello | alreet, areet, y'alreet, ye alreet, you alright, you all right | Alreet, pet? | Hello, love. | A greeting, not a question about your health. Say "Aye, alreet" and carry on. | Newcastle University, Geordie Dictionary: A Beginner's Guide (2026)
+ncl.pet | meaning | 1 | pet, hinny, flower, marra | pet, hinny, flower, marra, kidda, bonny lad, bonny lass | Thanks, pet. | Thank you, love. | Friendly names for anyone, strangers included. "Marra" is mate. None of them is rude or flirtatious. | Newcastle University, Geordie Dictionary: A Beginner's Guide (2026) (hinny)
+ncl.howay | meaning | 1 | howay = come on | howay, haway | Howay, we're late. | Come on, we're late. | Also "you must be joking". "Howay the lads" is a football cheer. |
+ncl.nee-bother | meaning | 1 | nee bother = no problem | nee bother | Nee bother, pet. | No problem, love. | Also means "you're welcome". |
+ncl.ta | meaning | 1 | ta, cheers = thank you | ta, cheers | Ta, pet. | Thanks, love. | Heard all over Britain, and missed by most newcomers. |
+ncl.man | meaning | 2 | "man" at the end, said to anyone | howay man, aye man, nah man, why aye man | Howay, man! | Come on! | Said to men and women alike. It adds feeling, not meaning. |
+ncl.like | meaning | 2 | "like" at the end of a sentence |  | It's canny, like. | It's nice, you know. | It softens what was just said. It does not mean "similar to". |
+ncl.eeh | meaning | 2 | "eeh!" = surprise | eeh | Eeh, I never knew that! | Oh! I never knew that! |  |
+ncl.hadaway | meaning | 3 | hadaway = I don't believe you | hadaway, haddaway | Hadaway, man! | Get away! I don't believe you. | It can also mean "go away". |

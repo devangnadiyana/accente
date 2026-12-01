@@ -1,0 +1,29 @@
+# Accentè listening check: NEWCASTLE
+#
+# This file is also the RECORDING SCRIPT. Each line is one sentence for a local speaker to say,
+# naturally, at their normal speed. Save each recording as
+#
+#     src/main/resources/recordings/newcastle/<id>.mp3      for example  .../ncl-03.mp3
+#
+# Until a recording exists, the app reads the sentence out in the stand-in voice instead.
+#
+# DRAFT. A Geordie should read these aloud and reword any line they would not really say.
+#
+# One clip per line, five fields separated by |
+#
+#   id | level | Atlas features it tests | said (dialect spelling) | plain English
+#
+# Every feature id must exist in atlas/newcastle.txt or the app will not start.
+
+ncl-01 | 1 | ncl.alreet, ncl.pet, ncl.dee | Alreet pet, how ye deein? | Hello love, how are you doing?
+ncl-02 | 1 | ncl.aye, ncl.canny | Aye, it's a canny place to live, this. | Yes, this is a nice place to live.
+ncl-03 | 1 | ncl.gan, ncl.oo, ncl.ee | Are ye gannin doon the toon the neet? | Are you going into town tonight?
+ncl-04 | 2 | ncl.divvent, ncl.aa, ncl.like | I divvn't knaa where the bus stop is, like. | I don't know where the bus stop is.
+ncl-05 | 2 | ncl.us, ncl.run, ncl.me | Giz a minute, I'll just get me coat. | Give me a minute, I'll just get my coat.
+ncl-06 | 2 | ncl.wor, ncl.bairn | Wor bairn starts school on Monday. | Our child starts school on Monday.
+ncl-07 | 2 | ncl.howay, ncl.man | Howay man, we'll miss the Metro! | Come on, we'll miss the Metro!
+ncl-08 | 2 | ncl.nowt, ncl.dee | There's nowt in the fridge and nee milk either. | There's nothing in the fridge and no milk either.
+ncl-09 | 3 | ncl.stottin, ncl.gan, ncl.yem | It's stottin doon, I'm gannin yem. | It's pouring with rain, I'm going home.
+ncl-10 | 3 | ncl.telt, ncl.cannit | I telt ye, ye cannit park there. | I told you, you can't park there.
+ncl-11 | 3 | ncl.bait, ncl.gan, ncl.oo | Have ye got your bait, or are ye gannin oot for scran? | Have you got your lunch, or are you going out for food?
+ncl-12 | 3 | ncl.aye, ncl.er, ncl.belta | Why aye, it was a propa belta of a night. | Yes, of course, it was a really great night.
