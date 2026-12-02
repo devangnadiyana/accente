@@ -39,8 +39,7 @@ Renaming the Work, rewording it, translating it into another programming languag
 The system set out in the Work was conceived and built by the Owner. Its history is recorded in this repository from 31 August 2026, and it has been public since 1 December 2026. The file ORIGIN.md describes the system and the concept behind it. That publication is prior art against any later application by anyone else to patent the same system or an obvious variation of it. Any application derived from the Work will be opposed, and the Owner will claim entitlement to it. The Owner reserves the right to seek patent, design and trade mark protection for the Work and for later versions of it.
 
 ## 7. Name
-
-Accentè is the name under which the Owner offers this product. You may not use that name for a similar product or service, or present any other product as Accentè or as connected with it.
+Accentè is a working name and it may change. The Owner claims no exclusive right in the name at this stage. Before the product goes live, the Owner will check whether any other person holds earlier rights in the name and will change it if that is needed. No connection with any other business or product of the same or a similar name is intended or claimed. This document protects the Work under whatever name it carries, now or later. You may not present the Work, or anything derived from it, as your own under any name.
 
 ## 8. Unpublished material
 
