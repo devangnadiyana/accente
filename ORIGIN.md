@@ -9,7 +9,11 @@
 
 ## The concept
 
-Accentè simulates what it is like to arrive in a particular place and talk with the people who live there, so that a person can rehearse those conversations before going. The learner talks, by typing or by voice, to an AI character who speaks as a local of that place speaks, with its accent, its words and its turns of phrase, in a scene a newcomer meets there, such as a taxi from the station, a hospital ward or a flat viewing. The system notices what the learner fails to understand and trains exactly that. The aim is that the learner can follow the people who live there from the day they arrive.
+Accentè simulates what it is like to arrive in a particular place and talk with the people who live there, so that a person can rehearse those conversations before going. The learner talks, by typing or by voice, to an AI character who speaks as a local of that place speaks, with its accent, its words and its turns of phrase, in a scene a newcomer meets there, such as a taxi from the station, a hospital ward or a flat viewing. 
+
+Accentè is a working name and may change. This statement applies to the system described here under whatever name it carries.
+
+The system notices what the learner fails to understand and trains exactly that. The aim is that the learner can follow the people who live there from the day they arrive.
 
 The concept is not limited to these cities or to English. It covers any place, accent, dialect or language, and any situation a newcomer will meet there.
 
