@@ -198,3 +198,7 @@ Browsers only allow the microphone on `https://` pages (and on localhost). The h
 - "Delete my data". Until it exists, delete a learner's rows by hand when asked.
 - Payments, a dashboard, the phone app, pronunciation scoring.
 - Database migrations. Tables are created and extended automatically from the Java classes (`ddl-auto=update`), which never renames or removes a column.
+
+## Copyright and ownership
+
+© 2026 Devang Nadiyana. All rights reserved worldwide. Accentè is proprietary and is not open source. Nothing here may be copied, used, adapted or built on without my written permission. See LICENSE.md for the terms and ORIGIN.md for the record of who created Accentè and when.
